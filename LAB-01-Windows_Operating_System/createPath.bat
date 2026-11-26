@@ -1,5 +1,5 @@
 @echo off
-echo KREIRANJE FOLDERA / CREATING FOLDER
+echo "KREIRANJE FOLDERA / CREATING FOLDER"
 
 rem kreiranje batch skripte koja kreira zadatu strukturu foldera prema LAB vezbi
 rem OVO URADITI PRE SVAKOG ZADATKA KOJI SE RADI (PRVO OVU SKRIPTU POKRECETE PA ONDA PISETE ZADATKE/TASKOVE)

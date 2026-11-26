@@ -1,12 +1,10 @@
 @echo off
 set "pocetna=%cd%"
 
-goto :tekst_zadatka
-1. Pozicionirati se na vrh stabla. Uneti od korisnika folder u koji treba preći (npr. d) i naziv fajla. Ako u 
-izabranom folderu postoji fajl sa zadatim imenom, promeniti ime postojećem fajlu na nesto.txt a u 
-traženi fajl zapisati trenutni datum i vreme, u zasebnim linijama. Vratiti se na početnu lokaciju. Da li se i 
-kako nabrojani koraci mogu izvršiti kroz grafički interfejs Windows-a?    
-:tekst_zadatka
+rem 1. Pozicionirati se na vrh stabla. Uneti od korisnika folder u koji treba preći (npr. d) i naziv fajla. Ako u 
+rem izabranom folderu postoji fajl sa zadatim imenom, promeniti ime postojećem fajlu na nesto.txt a u 
+rem traženi fajl zapisati trenutni datum i vreme, u zasebnim linijama. Vratiti se na početnu lokaciju. Da li se i 
+rem kako nabrojani koraci mogu izvršiti kroz grafički interfejs Windows-a?    
 
 rem 1. Pozicioniranje na vrh stabla (koren trenutnog diska)
 cd \
@@ -26,4 +24,12 @@ echo %time% >> "%file_name%"
 
 rem 3. Povratak na pocetnu lokaciju
 cd /d "%pocetna%"
+
+rem Ovo su koraci koji se mogu izvršiti kroz grafički interfejs Windows-a:
+rem 1. Otvoriti File Explorer.
+rem 2. Navigirati do željenog foldera (npr. d).
+rem 3. Proveriti da li fajl sa zadatim imenom postoji. Ako
+rem 4. Ako fajl postoji, desni klik na njega i odabrati "Rename" da se promeni ime fajla na nesto.txt.
+rem 5. Desni klik u folderu i odabrati "New" > "Text Document" da se kreira novi fajl sa zadatim imenom.
+rem 6. Otvoriti novi fajl dvostrukim klikom i uneti trenutni datum i vreme u zasebnim linijama.
 
