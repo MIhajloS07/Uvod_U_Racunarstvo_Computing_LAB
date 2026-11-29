@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="280" viewBox="0 0 800 280">
+<rect width="800" height="280" rx="12" fill="#0d1117" stroke="#30363d"/>
+<rect width="800" height="34" rx="12" fill="#161b22"/>
+<circle cx="22" cy="17" r="6" fill="#ff5f56"/><circle cx="42" cy="17" r="6" fill="#ffbd2e"/><circle cx="62" cy="17" r="6" fill="#27c93f"/>
+<text x="400" y="22" fill="#8b949e" font-family="Consolas,monospace" font-size="13" text-anchor="middle">cmd.exe</text>
+<text x="24" y="66" fill="#e6edf3" font-family="Consolas,monospace" font-size="15" opacity="0">C:\> cd LAB-01-Windows_Operating_System<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.067;0.077;0.95;1" dur="14s" repeatCount="indefinite"/></text>
+<text x="24" y="96" fill="#e6edf3" font-family="Consolas,monospace" font-size="15" opacity="0">C:\LAB-01> resenje.bat<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.200;0.210;0.95;1" dur="14s" repeatCount="indefinite"/></text>
+<text x="24" y="126" fill="#3fb950" font-family="Consolas,monospace" font-size="15" opacity="0">[OK] Provera okruzenja ........ Windows<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.333;0.343;0.95;1" dur="14s" repeatCount="indefinite"/></text>
+<text x="24" y="156" fill="#3fb950" font-family="Consolas,monospace" font-size="15" opacity="0">[OK] Kreiranje foldera ........ gotovo<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.467;0.477;0.95;1" dur="14s" repeatCount="indefinite"/></text>
+<text x="24" y="186" fill="#3fb950" font-family="Consolas,monospace" font-size="15" opacity="0">[OK] Kopiranje fajlova ........ gotovo<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.600;0.610;0.95;1" dur="14s" repeatCount="indefinite"/></text>
+<text x="24" y="216" fill="#58a6ff" font-family="Consolas,monospace" font-size="15" opacity="0">Zadatak 1 uspesno resen!<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.733;0.743;0.95;1" dur="14s" repeatCount="indefinite"/></text>
+<rect x="24" y="232" width="9" height="17" fill="#e6edf3"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+</svg>
