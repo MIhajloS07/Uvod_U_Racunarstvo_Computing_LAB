@@ -8,15 +8,15 @@ rem kako nabrojani koraci mogu izvršiti kroz grafički interfejs Windows-a?
 rem kreiranje strukture foldera
 md a 
 cd a
-for %%p in (e,f,g) do (md %%p)
+for %%p in (e,f,g) do ( if not exist %%p md %%p )
 cd .. 
 md b 
 cd b
-for %%p in (h,i) do (md %%p)
+for %%p in (h,i) do ( if not exist %%p md %%p )
 cd .. 
 md c 
 cd c
-for %%p in (j,k,l) do (md %%p)
+for %%p in (j,k,l) do ( if not exist %%p md %%p )
 cd .. 
 md d\m\n
 
@@ -24,27 +24,17 @@ set /p prvi_folder="Unesi prvi folder: "
 set /p drugi_folder="Unesi drugi folder: "
 set /p treci_folder="Unesi treci folder: "
 
-cd /d "%pocetna%\a"
-if not exist "%prvi_folder%" (
-    mkdir "%prvi_folder%"
-)
-cd /d "%pocetna%\b"
-if not exist "%drugi_folder%" (
-    mkdir "%drugi_folder%"
-)
-cd /d "%pocetna%\d"
-if not exist "%treci_folder%" (
-    mkdir "%treci_folder%"
+for %%p in (a,b,d) do ( 
+    cd /d "%pocetna%\%%p"
+    for %%i in ( "%prvi_folder%", "%drugi_folder%", "%treci_folder%" ) do (
+        mkdir %%i
+    )
 )
 
-cd /d "%pocetna%\a\%prvi_folder%"
-tasklist > "procesi.txt"
-
-cd /d "%pocetna%\b\%drugi_folder%"
-tasklist > "procesi.txt"
-
-cd /d "%pocetna%\d\%treci_folder%"
-tasklist > "procesi.txt"
+for %%p in (a,b,d) do ( 
+    cd /d "%pocetna%\%%p"
+    tasklist > "procesi.txt"
+)
 
 rem Ovo su koraci koji se mogu izvršiti kroz graficki interfejs Windows-a:
 rem 1. Otvoriti File Explorer.
