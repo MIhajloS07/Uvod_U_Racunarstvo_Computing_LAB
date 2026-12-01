@@ -35,7 +35,7 @@ Ovaj repozitorijum sadrži **rešenja laboratorijskih vežbi** iz predmeta **Uvo
 | Logička kola i digitalna logika | Logisim |
 | Simulacija asemblera | Asembler simulator |
 | Računarske mreže | Packet Tracer / alati komandne linije |
-| Web osnove | HTML |
+| Web osnove | HTML, pocetak web razvoja |
 
 ## 🗂️ Pregled vežbi
 
