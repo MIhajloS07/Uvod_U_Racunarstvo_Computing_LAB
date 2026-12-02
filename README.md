@@ -82,10 +82,10 @@ resenje.bat
 
 Doprinosi su dobrodošli. Ako neko ima volje i znanja, može da:
 
-- 🐛 **prijavi grešku** u rešenju ili u tekstu zadatka ([Issues](../../issues/new/choose)),
-- ✏️ **predloži izmenu** kroz Pull Request,
-- 💡 **predloži bolje ili kraće rešenje**,
-- 🌍 **popravi prevod** ili dodavanje komentara.
+- **prijavi grešku** u rešenju ili u tekstu zadatka ([Issues](../../issues/new/choose)),
+- **predloži izmenu** kroz Pull Request,
+- **predloži bolje ili kraće rešenje**,
+- **popravi prevod** ili dodavanje komentara.
 
 Detalji su u [CONTRIBUTING.md](CONTRIBUTING.md). Kratko:
 
