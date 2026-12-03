@@ -72,8 +72,7 @@ git clone https://github.com/MIhajloS07/Uvod_U_Racunarstvo_Computing_LAB.git
 :: 2. Uđi u željenu vežbu
 cd Uvod_U_Racunarstvo_Computing_LAB\LAB-01-Windows_Operating_System
 
-:: 3. Pokreni skriptu (po mogućstvu u CMD-u, ne dvoklikom)
-resenje.bat
+:: 3. Otvori fajl u odredjenom softveru na osnovu laboratorijske vezbe i testiraj na svom racunaru
 ```
 
 ⚠️ **Pre pokretanja** pročitaj skriptu. Batch skripte mogu da prave, premeštaju i brišu fajlove, pa ih isprobaj u testnom folderu.
