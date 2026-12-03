@@ -160,8 +160,7 @@ git clone https://github.com/MIhajloS07/Uvod_U_Racunarstvo_Computing_LAB.git
 :: 2. Enter the lab you want
 cd Uvod_U_Racunarstvo_Computing_LAB\LAB-01-Windows_Operating_System
 
-:: 3. Run the script (preferably from CMD, not by double-clicking)
-resenje.bat
+:: 3. Open the file in the specified software according to the lab exercise and test it on your computer
 ```
 
 ⚠️ **Read the script before running it.** Batch scripts can create, move and delete files, so try them in a test folder first.
