@@ -41,7 +41,7 @@ Ovaj repozitorijum sadrži **rešenja laboratorijskih vežbi** iz predmeta **Uvo
 
 | Vežba | Tema | Status |
 |---|---|---|
-| [LAB-01](LAB-01-Windows_Operating_System) | Windows operativni sistem | ✅ Objavljeno |
+| [LAB-01](LAB-01-Windows_Operating_System) | Windows operativni sistem | 🟢 Objavljeno |
 | [LAB-02](LAB-02-LogiSim_basics) | LogiSim osnove | U trenutnoj pripremi |
 | LAB-03 | _uskoro_ | ⏳ U pripremi |
 | ... | ... | ... |
