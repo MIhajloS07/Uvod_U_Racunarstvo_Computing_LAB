@@ -86,7 +86,7 @@ Doprinosi su dobrodošli. Ako neko ima volje i znanja, može da:
 - **predloži bolje ili kraće rešenje**,
 - **popravi prevod** ili dodavanje komentara.
 
-Detalji su u [CONTRIBUTING.md](CONTRIBUTING.md). Kratko:
+Kratko:
 
 1. Napravi **Fork** repozitorijuma.
 2. Napravi granu: `git checkout -b izmena/lab01-zadatak2`
@@ -174,7 +174,7 @@ Contributions are welcome. Anyone who wants to help can:
 - 💡 **suggest a better or shorter solution**,
 - 🌍 **improve translations** or add comments.
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for details. In short:
+for details. In short:
 
 1. **Fork** the repository.
 2. Create a branch: `git checkout -b fix/lab01-task2`
