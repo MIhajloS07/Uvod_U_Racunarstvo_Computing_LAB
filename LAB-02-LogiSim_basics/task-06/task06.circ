@@ -5,7 +5,13 @@ This file is intended to be loaded by Logisim (http://www.cburch.com/logisim/).
   <lib desc="#Gates" name="1"/>
   <lib desc="#Plexers" name="2"/>
   <lib desc="#Arithmetic" name="3"/>
-  <lib desc="#Memory" name="4"/>
+  <lib desc="#Memory" name="4">
+    <tool name="ROM">
+      <a name="contents">addr/data: 8 8
+0
+</a>
+    </tool>
+  </lib>
   <lib desc="#I/O" name="5"/>
   <lib desc="#Base" name="6">
     <tool name="Text Tool">
@@ -53,5 +59,107 @@ This file is intended to be loaded by Logisim (http://www.cburch.com/logisim/).
     <a name="clabel" val=""/>
     <a name="clabelup" val="east"/>
     <a name="clabelfont" val="SansSerif plain 12"/>
+    <wire from="(280,310)" to="(340,310)"/>
+    <wire from="(690,350)" to="(690,360)"/>
+    <wire from="(450,330)" to="(450,340)"/>
+    <wire from="(280,300)" to="(280,310)"/>
+    <wire from="(370,330)" to="(370,340)"/>
+    <wire from="(320,300)" to="(320,320)"/>
+    <wire from="(320,280)" to="(320,300)"/>
+    <wire from="(280,230)" to="(580,230)"/>
+    <wire from="(210,280)" to="(320,280)"/>
+    <wire from="(100,300)" to="(100,320)"/>
+    <wire from="(100,280)" to="(100,300)"/>
+    <wire from="(630,350)" to="(630,380)"/>
+    <wire from="(570,260)" to="(570,340)"/>
+    <wire from="(160,340)" to="(260,340)"/>
+    <wire from="(100,320)" to="(130,320)"/>
+    <wire from="(100,300)" to="(130,300)"/>
+    <wire from="(390,310)" to="(420,310)"/>
+    <wire from="(480,280)" to="(510,280)"/>
+    <wire from="(100,240)" to="(100,280)"/>
+    <wire from="(170,300)" to="(190,300)"/>
+    <wire from="(210,320)" to="(230,320)"/>
+    <wire from="(210,300)" to="(230,300)"/>
+    <wire from="(460,300)" to="(470,300)"/>
+    <wire from="(380,300)" to="(390,300)"/>
+    <wire from="(280,240)" to="(280,300)"/>
+    <wire from="(560,260)" to="(570,260)"/>
+    <wire from="(200,300)" to="(200,360)"/>
+    <wire from="(580,230)" to="(580,370)"/>
+    <wire from="(70,310)" to="(130,310)"/>
+    <wire from="(160,330)" to="(160,340)"/>
+    <wire from="(190,300)" to="(190,310)"/>
+    <wire from="(390,300)" to="(390,310)"/>
+    <wire from="(260,330)" to="(260,340)"/>
+    <wire from="(280,230)" to="(280,240)"/>
+    <wire from="(450,340)" to="(570,340)"/>
+    <wire from="(480,390)" to="(600,390)"/>
+    <wire from="(410,280)" to="(410,300)"/>
+    <wire from="(410,300)" to="(410,320)"/>
+    <wire from="(100,280)" to="(210,280)"/>
+    <wire from="(470,280)" to="(470,300)"/>
+    <wire from="(200,360)" to="(690,360)"/>
+    <wire from="(260,340)" to="(370,340)"/>
+    <wire from="(400,300)" to="(400,380)"/>
+    <wire from="(210,280)" to="(210,300)"/>
+    <wire from="(210,300)" to="(210,320)"/>
+    <wire from="(190,310)" to="(230,310)"/>
+    <wire from="(400,380)" to="(630,380)"/>
+    <wire from="(280,240)" to="(510,240)"/>
+    <wire from="(660,350)" to="(660,370)"/>
+    <wire from="(600,350)" to="(600,390)"/>
+    <wire from="(320,280)" to="(410,280)"/>
+    <wire from="(320,300)" to="(340,300)"/>
+    <wire from="(320,320)" to="(340,320)"/>
+    <wire from="(480,280)" to="(480,390)"/>
+    <wire from="(410,300)" to="(420,300)"/>
+    <wire from="(410,320)" to="(420,320)"/>
+    <wire from="(390,300)" to="(400,300)"/>
+    <wire from="(470,280)" to="(480,280)"/>
+    <wire from="(270,300)" to="(280,300)"/>
+    <wire from="(370,340)" to="(450,340)"/>
+    <wire from="(190,300)" to="(200,300)"/>
+    <wire from="(580,370)" to="(660,370)"/>
+    <comp lib="0" loc="(690,350)" name="Pin">
+      <a name="facing" val="south"/>
+      <a name="output" val="true"/>
+      <a name="labelloc" val="east"/>
+    </comp>
+    <comp lib="4" loc="(270,300)" name="J-K Flip-Flop">
+      <a name="trigger" val="falling"/>
+    </comp>
+    <comp lib="0" loc="(600,350)" name="Pin">
+      <a name="facing" val="south"/>
+      <a name="output" val="true"/>
+      <a name="labelloc" val="east"/>
+    </comp>
+    <comp lib="0" loc="(100,240)" name="Pin">
+      <a name="facing" val="south"/>
+      <a name="tristate" val="false"/>
+    </comp>
+    <comp lib="4" loc="(380,300)" name="J-K Flip-Flop">
+      <a name="trigger" val="falling"/>
+    </comp>
+    <comp lib="0" loc="(630,350)" name="Pin">
+      <a name="facing" val="south"/>
+      <a name="output" val="true"/>
+      <a name="labelloc" val="east"/>
+    </comp>
+    <comp lib="1" loc="(560,260)" name="AND Gate">
+      <a name="inputs" val="2"/>
+    </comp>
+    <comp lib="0" loc="(70,310)" name="Clock"/>
+    <comp lib="4" loc="(170,300)" name="J-K Flip-Flop">
+      <a name="trigger" val="falling"/>
+    </comp>
+    <comp lib="4" loc="(460,300)" name="J-K Flip-Flop">
+      <a name="trigger" val="falling"/>
+    </comp>
+    <comp lib="0" loc="(660,350)" name="Pin">
+      <a name="facing" val="south"/>
+      <a name="output" val="true"/>
+      <a name="labelloc" val="east"/>
+    </comp>
   </circuit>
 </project>
