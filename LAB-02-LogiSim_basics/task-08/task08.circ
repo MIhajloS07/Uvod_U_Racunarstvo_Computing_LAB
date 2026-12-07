@@ -53,8 +53,8 @@ This file is intended to be loaded by Logisim (http://www.cburch.com/logisim/).
     <a name="clabel" val=""/>
     <a name="clabelup" val="east"/>
     <a name="clabelfont" val="SansSerif plain 12"/>
-    <wire from="(480,270)" to="(480,400)"/>
     <wire from="(500,210)" to="(500,340)"/>
+    <wire from="(480,270)" to="(480,400)"/>
     <wire from="(170,400)" to="(480,400)"/>
     <wire from="(480,270)" to="(530,270)"/>
     <wire from="(260,250)" to="(380,250)"/>
@@ -84,22 +84,32 @@ This file is intended to be loaded by Logisim (http://www.cburch.com/logisim/).
     <wire from="(370,310)" to="(450,310)"/>
     <wire from="(130,250)" to="(200,250)"/>
     <wire from="(130,360)" to="(200,360)"/>
+    <comp lib="6" loc="(89,362)" name="Text">
+      <a name="text" val="K"/>
+    </comp>
+    <comp lib="6" loc="(88,312)" name="Text">
+      <a name="text" val="CLK"/>
+    </comp>
+    <comp lib="6" loc="(89,255)" name="Text">
+      <a name="text" val="J"/>
+    </comp>
+    <comp lib="0" loc="(130,250)" name="Pin">
+      <a name="tristate" val="false"/>
+    </comp>
+    <comp lib="0" loc="(130,310)" name="Clock"/>
+    <comp lib="1" loc="(260,250)" name="NAND Gate">
+      <a name="inputs" val="3"/>
+    </comp>
     <comp lib="1" loc="(440,270)" name="NAND Gate">
       <a name="inputs" val="2"/>
     </comp>
     <comp lib="1" loc="(260,360)" name="NAND Gate">
       <a name="inputs" val="3"/>
     </comp>
-    <comp lib="6" loc="(89,255)" name="Text">
-      <a name="text" val="J"/>
-    </comp>
     <comp lib="0" loc="(530,270)" name="Pin">
       <a name="facing" val="west"/>
       <a name="output" val="true"/>
       <a name="labelloc" val="east"/>
-    </comp>
-    <comp lib="0" loc="(130,250)" name="Pin">
-      <a name="tristate" val="false"/>
     </comp>
     <comp lib="1" loc="(440,340)" name="NAND Gate">
       <a name="inputs" val="2"/>
@@ -110,12 +120,6 @@ This file is intended to be loaded by Logisim (http://www.cburch.com/logisim/).
     <comp lib="6" loc="(601,346)" name="Text">
       <a name="text" val="Q komplement"/>
     </comp>
-    <comp lib="1" loc="(260,250)" name="NAND Gate">
-      <a name="inputs" val="3"/>
-    </comp>
-    <comp lib="0" loc="(130,310)" name="Pin">
-      <a name="tristate" val="false"/>
-    </comp>
     <comp lib="0" loc="(530,340)" name="Pin">
       <a name="facing" val="west"/>
       <a name="output" val="true"/>
@@ -123,12 +127,6 @@ This file is intended to be loaded by Logisim (http://www.cburch.com/logisim/).
     </comp>
     <comp lib="6" loc="(560,276)" name="Text">
       <a name="text" val="Q"/>
-    </comp>
-    <comp lib="6" loc="(88,312)" name="Text">
-      <a name="text" val="CLK"/>
-    </comp>
-    <comp lib="6" loc="(89,362)" name="Text">
-      <a name="text" val="K"/>
     </comp>
   </circuit>
 </project>

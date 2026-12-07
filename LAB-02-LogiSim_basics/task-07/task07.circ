@@ -61,50 +61,45 @@ This file is intended to be loaded by Logisim (http://www.cburch.com/logisim/).
     <a name="clabelfont" val="SansSerif plain 12"/>
     <wire from="(500,280)" to="(500,350)"/>
     <wire from="(480,310)" to="(480,380)"/>
-    <wire from="(500,280)" to="(560,280)"/>
+    <wire from="(190,460)" to="(510,460)"/>
     <wire from="(100,260)" to="(160,260)"/>
     <wire from="(450,280)" to="(500,280)"/>
+    <wire from="(510,280)" to="(560,280)"/>
     <wire from="(160,260)" to="(160,400)"/>
     <wire from="(350,350)" to="(350,360)"/>
     <wire from="(350,300)" to="(350,310)"/>
-    <wire from="(280,260)" to="(390,260)"/>
-    <wire from="(280,400)" to="(390,400)"/>
-    <wire from="(480,380)" to="(480,460)"/>
+    <wire from="(520,380)" to="(560,380)"/>
+    <wire from="(290,260)" to="(390,260)"/>
+    <wire from="(290,400)" to="(390,400)"/>
     <wire from="(190,280)" to="(230,280)"/>
     <wire from="(190,380)" to="(230,380)"/>
     <wire from="(190,420)" to="(230,420)"/>
+    <wire from="(190,240)" to="(230,240)"/>
     <wire from="(350,360)" to="(390,360)"/>
-    <wire from="(190,460)" to="(480,460)"/>
     <wire from="(350,300)" to="(390,300)"/>
+    <wire from="(480,380)" to="(520,380)"/>
     <wire from="(450,380)" to="(480,380)"/>
     <wire from="(100,330)" to="(190,330)"/>
+    <wire from="(190,200)" to="(190,240)"/>
     <wire from="(190,420)" to="(190,460)"/>
     <wire from="(350,350)" to="(500,350)"/>
     <wire from="(190,280)" to="(190,330)"/>
     <wire from="(190,330)" to="(190,380)"/>
-    <wire from="(480,380)" to="(560,380)"/>
+    <wire from="(500,280)" to="(510,280)"/>
+    <wire from="(510,280)" to="(510,460)"/>
+    <wire from="(520,200)" to="(520,380)"/>
+    <wire from="(190,200)" to="(520,200)"/>
     <wire from="(160,260)" to="(230,260)"/>
     <wire from="(160,400)" to="(230,400)"/>
     <wire from="(350,310)" to="(480,310)"/>
-    <comp lib="0" loc="(560,380)" name="Pin">
-      <a name="facing" val="west"/>
-      <a name="output" val="true"/>
-      <a name="labelloc" val="east"/>
+    <comp lib="1" loc="(290,400)" name="NAND Gate">
+      <a name="inputs" val="3"/>
     </comp>
     <comp lib="6" loc="(61,336)" name="Text">
       <a name="text" val="CLK"/>
     </comp>
     <comp lib="0" loc="(100,260)" name="Pin">
       <a name="tristate" val="false"/>
-    </comp>
-    <comp lib="1" loc="(450,280)" name="NOR Gate">
-      <a name="inputs" val="2"/>
-    </comp>
-    <comp lib="1" loc="(280,400)" name="AND Gate">
-      <a name="inputs" val="3"/>
-    </comp>
-    <comp lib="1" loc="(280,260)" name="AND Gate">
-      <a name="inputs" val="3"/>
     </comp>
     <comp lib="6" loc="(61,268)" name="Text">
       <a name="text" val="T"/>
@@ -114,10 +109,19 @@ This file is intended to be loaded by Logisim (http://www.cburch.com/logisim/).
       <a name="output" val="true"/>
       <a name="labelloc" val="east"/>
     </comp>
-    <comp lib="0" loc="(100,330)" name="Pin">
-      <a name="tristate" val="false"/>
+    <comp lib="1" loc="(290,260)" name="NAND Gate">
+      <a name="inputs" val="3"/>
     </comp>
-    <comp lib="1" loc="(450,380)" name="NOR Gate">
+    <comp lib="0" loc="(560,380)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="labelloc" val="east"/>
+    </comp>
+    <comp lib="1" loc="(450,280)" name="NAND Gate">
+      <a name="inputs" val="2"/>
+    </comp>
+    <comp lib="0" loc="(100,330)" name="Clock"/>
+    <comp lib="1" loc="(450,380)" name="NAND Gate">
       <a name="inputs" val="2"/>
     </comp>
   </circuit>
