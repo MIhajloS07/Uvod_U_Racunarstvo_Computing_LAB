@@ -57,12 +57,13 @@ This file is intended to be loaded by Logisim (http://www.cburch.com/logisim/).
     <wire from="(400,220)" to="(430,220)"/>
     <wire from="(430,220)" to="(460,220)"/>
     <wire from="(400,300)" to="(420,300)"/>
+    <wire from="(160,220)" to="(160,260)"/>
+    <wire from="(160,260)" to="(160,300)"/>
     <wire from="(160,220)" to="(180,220)"/>
-    <wire from="(140,250)" to="(160,250)"/>
     <wire from="(160,300)" to="(180,300)"/>
+    <wire from="(140,260)" to="(160,260)"/>
     <wire from="(330,270)" to="(330,280)"/>
     <wire from="(330,240)" to="(330,250)"/>
-    <wire from="(160,250)" to="(160,300)"/>
     <wire from="(330,280)" to="(340,280)"/>
     <wire from="(330,240)" to="(340,240)"/>
     <wire from="(430,220)" to="(430,270)"/>
@@ -70,55 +71,52 @@ This file is intended to be loaded by Logisim (http://www.cburch.com/logisim/).
     <wire from="(330,270)" to="(430,270)"/>
     <wire from="(140,180)" to="(180,180)"/>
     <wire from="(140,340)" to="(180,340)"/>
-    <wire from="(160,220)" to="(160,250)"/>
     <wire from="(420,300)" to="(460,300)"/>
     <wire from="(240,320)" to="(340,320)"/>
     <wire from="(240,200)" to="(340,200)"/>
-    <comp lib="6" loc="(497,225)" name="Text">
-      <a name="text" val="Qn"/>
-    </comp>
-    <comp lib="6" loc="(108,346)" name="Text">
-      <a name="text" val="R"/>
-    </comp>
     <comp lib="6" loc="(107,188)" name="Text">
       <a name="text" val="S"/>
+    </comp>
+    <comp lib="1" loc="(400,220)" name="NAND Gate">
+      <a name="inputs" val="2"/>
+    </comp>
+    <comp lib="0" loc="(140,260)" name="Clock"/>
+    <comp lib="1" loc="(240,200)" name="NAND Gate">
+      <a name="inputs" val="2"/>
     </comp>
     <comp lib="0" loc="(460,220)" name="Pin">
       <a name="facing" val="west"/>
       <a name="output" val="true"/>
       <a name="labelloc" val="east"/>
     </comp>
-    <comp lib="6" loc="(77,256)" name="Text">
-      <a name="text" val="Clock Pulse"/>
-    </comp>
-    <comp lib="1" loc="(240,320)" name="NAND Gate">
-      <a name="inputs" val="2"/>
-    </comp>
-    <comp lib="0" loc="(140,250)" name="Pin">
-      <a name="tristate" val="false"/>
-    </comp>
     <comp lib="0" loc="(140,180)" name="Pin">
       <a name="tristate" val="false"/>
     </comp>
-    <comp lib="1" loc="(240,200)" name="NAND Gate">
-      <a name="inputs" val="2"/>
-    </comp>
-    <comp lib="1" loc="(400,300)" name="NAND Gate">
-      <a name="inputs" val="2"/>
-    </comp>
-    <comp lib="6" loc="(498,306)" name="Text">
-      <a name="text" val="Qn`"/>
-    </comp>
     <comp lib="0" loc="(140,340)" name="Pin">
       <a name="tristate" val="false"/>
-    </comp>
-    <comp lib="1" loc="(400,220)" name="NAND Gate">
-      <a name="inputs" val="2"/>
     </comp>
     <comp lib="0" loc="(460,300)" name="Pin">
       <a name="facing" val="west"/>
       <a name="output" val="true"/>
       <a name="labelloc" val="east"/>
+    </comp>
+    <comp lib="6" loc="(108,346)" name="Text">
+      <a name="text" val="R"/>
+    </comp>
+    <comp lib="1" loc="(240,320)" name="NAND Gate">
+      <a name="inputs" val="2"/>
+    </comp>
+    <comp lib="6" loc="(497,225)" name="Text">
+      <a name="text" val="Qn"/>
+    </comp>
+    <comp lib="6" loc="(77,256)" name="Text">
+      <a name="text" val="Clock Pulse"/>
+    </comp>
+    <comp lib="6" loc="(498,306)" name="Text">
+      <a name="text" val="Qn`"/>
+    </comp>
+    <comp lib="1" loc="(400,300)" name="NAND Gate">
+      <a name="inputs" val="2"/>
     </comp>
   </circuit>
 </project>
