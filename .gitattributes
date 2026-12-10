@@ -1,0 +1,6 @@
+*.asm linguist-language=Assembly
+*.s linguist-language=Assembly
+*.S linguist-language=Assembly
+*.inc linguist-language=Assembly
+*.bat linguist-vendored
+*.cmd linguist-vendored
