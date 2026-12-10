@@ -6,7 +6,8 @@
 [![Platform](https://img.shields.io/badge/platform-Windows-0078D6?logo=windows&logoColor=white)](#)
 [![Batch](https://img.shields.io/badge/scripting-Batch-4D4D4D?logo=windowsterminal&logoColor=white)](#)
 [![Logisim](https://img.shields.io/badge/simulation-Logisim-orange)](#)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Assembly](https://img.shields.io/badge/assembly-SimpSim-6E4C13)](#)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/MIhajloS07/Uvod_U_Racunarstvo_Computing_LAB/pulls)
 [![Issues](https://img.shields.io/github/issues/MIhajloS07/Uvod_U_Racunarstvo_Computing_LAB)](https://github.com/MIhajloS07/Uvod_U_Racunarstvo_Computing_LAB/issues)
 [![Last commit](https://img.shields.io/github/last-commit/MIhajloS07/Uvod_U_Racunarstvo_Computing_LAB)](https://github.com/MIhajloS07/Uvod_U_Racunarstvo_Computing_LAB/commits/main)
 
@@ -22,7 +23,7 @@
 
 ## O projektu
 
-Ovaj repozitorijum sadrži **rešenja laboratorijskih vežbi** iz predmeta **Uvod u računarstvo** na **Elektronskom fakultetu u Nišu**. Uz svako rešenje nalazi se tekst zadatka, objašnjenje postupka i, gde je primenljivo, skripta ili simulacija.
+Ovaj repozitorijum sadrži **rešenja laboratorijskih vežbi** iz predmeta **Uvod u računarstvo** na **Elektronskom fakultetu u Nišu**. Uz rešenja se nalazi objašnjenje postupka i, gde je primenljivo, skripta, simulacija ili asemblerski program sa snimcima ekrana korak po korak.
 
 > **Cilj:** da studentima bude referenca za učenje i proveru, a ne gotov kod za prepisivanje.
 
@@ -30,20 +31,20 @@ Ovaj repozitorijum sadrži **rešenja laboratorijskih vežbi** iz predmeta **Uvo
 
 | Oblast | Alati |
 |---|---|
-| Operativni sistem Windows, administracija | CMD, PowerShell |
-| Batch skriptovanje | `.bat` / `.cmd` |
+| Operativni sistem Windows i komandna linija | CMD |
+| Batch skriptovanje | `.bat` |
 | Logička kola i digitalna logika | Logisim |
-| Simulacija asemblera | Asembler simulator |
-| Računarske mreže | Packet Tracer / alati komandne linije |
-| Web osnove | HTML, pocetak web razvoja |
+| Simulacija rada procesora i osnove asemblera | SimpSim (Simple Simulator) |
+
+> Nove oblasti se dodaju kako stižu nove vežbe.
 
 ## 🗂️ Pregled vežbi
 
 | Vežba | Tema | Status |
 |---|---|---|
-| [LAB-01](LAB-01-Windows_Operating_System) | Windows operativni sistem | 🟢 Objavljeno |
-| [LAB-02](LAB-02-LogiSim_basics) | LogiSim osnove | 🟢 Objavljeno |
-| LAB-03 | _uskoro_ | ⏳ U trenutnoj pripremi |
+| [LAB-01](LAB-01-Windows_Operating_System) | Windows operativni sistem i batch skripte | 🟢 Objavljeno |
+| [LAB-02](LAB-02-LogiSim_basics) | Logisim osnove | 🟢 Objavljeno |
+| [LAB-03](LAB-03%20-%20Processor%20Work%20Simulator%20SimpSim%20and%20the%20Basics%20of%20Assembly) | SimpSim simulator i osnove asemblera | 🟢 Objavljeno |
 | LAB-04 | _uskoro_ | ⏳ |
 
 > Tabela se dopunjuje kako se vežbe dodaju.
@@ -52,13 +53,18 @@ Ovaj repozitorijum sadrži **rešenja laboratorijskih vežbi** iz predmeta **Uvo
 
 ```text
 Uvod_U_Racunarstvo_Computing_LAB/
-├── assets/                       # Slike i animacije za README
 ├── .github/                      # Šabloni za issue i pull request
 ├── _TEMPLATE_LAB/                # Šablon za novu vežbu
+├── assets/                       # Slike i animacije za README
 ├── LAB-01-Windows_Operating_System/
-│   ├── README.md                 # Tekst zadatka + objašnjenje
-│   └── resenje/                  # Skripte, projekti, slike
-├── CONTRIBUTING.md
+│   ├── zadaci-tasks/             # Batch rešenja (task_1.bat … task_15.bat)
+│   └── zadaci-sa-objasnjenjem/   # Izabrani zadaci sa objašnjenjem
+├── LAB-02-LogiSim_basics/
+│   ├── task-01/ … task-15/       # Logisim kola (.circ) + dokumentacija
+│   └── NAPOMENA-OBAVEZNO-PROCITATI.md
+├── LAB-03 - Processor Work Simulator SimpSim and the Basics of Assembly/
+│   ├── task-01/ … task-15/       # program.asm + objasnjenje.md + snimci ekrana
+│   └── *.md                      # Uvod u SimpSim i asemblerski jezik
 ├── LICENSE
 └── README.md
 ```
@@ -72,8 +78,14 @@ git clone https://github.com/MIhajloS07/Uvod_U_Racunarstvo_Computing_LAB.git
 :: 2. Uđi u željenu vežbu
 cd Uvod_U_Racunarstvo_Computing_LAB\LAB-01-Windows_Operating_System
 
-:: 3. Otvori fajl u odredjenom softveru na osnovu laboratorijske vezbe i testiraj na svom racunaru
+:: 3. Otvori fajl u softveru za tu vežbu i testiraj ga na svom računaru
 ```
+
+| Vežba | Kako otvoriti |
+|---|---|
+| LAB-01 | Pokreni `.bat` fajl iz CMD-a |
+| LAB-02 | Otvori `.circ` fajl u Logisim-u |
+| LAB-03 | Otvori `program.asm` u SimpSim-u, pa ga asembliraj i izvrši |
 
 ⚠️ **Pre pokretanja** pročitaj skriptu. Batch skripte mogu da prave, premeštaju i brišu fajlove, pa ih isprobaj u testnom folderu.
 
@@ -81,12 +93,12 @@ cd Uvod_U_Racunarstvo_Computing_LAB\LAB-01-Windows_Operating_System
 
 Doprinosi su dobrodošli. Ako neko ima volje i znanja, može da:
 
-- **prijavi grešku** u rešenju ili u tekstu zadatka ([Issues](../../issues/new/choose)),
-- **predloži izmenu** kroz Pull Request,
-- **predloži bolje ili kraće rešenje**,
-- **popravi prevod** ili dodavanje komentara.
+- 🐛 **prijavi grešku** u rešenju ili u tekstu zadatka ([Issues](../../issues/new/choose)),
+- ✏️ **predloži izmenu** kroz Pull Request,
+- 💡 **predloži bolje ili kraće rešenje**,
+- 🌍 **popravi prevod** ili doda komentare.
 
-Kratko:
+Ukratko:
 
 1. Napravi **Fork** repozitorijuma.
 2. Napravi granu: `git checkout -b izmena/lab01-zadatak2`
@@ -100,7 +112,7 @@ Rešenja su objavljena u **edukativne svrhe**. Predavanje tuđeg rada kao svog m
 
 Tekstovi zadataka pripadaju autorima kursa / Elektronskom fakultetu u Nišu. Ako smatraš da neki sadržaj ne treba da bude javan, otvori issue ili me kontaktiraj, pa ću ga ukloniti.
 
-## Licenca
+## 📄 Licenca
 
 Kod i rešenja su pod [MIT licencom](LICENSE). © 2026 Mihajlo Stoiljković.
 
@@ -110,7 +122,7 @@ Kod i rešenja su pod [MIT licencom](LICENSE). © 2026 Mihajlo Stoiljković.
 
 ## About
 
-This repository contains **solutions to the lab exercises** for the **Introduction to Computing** (*Uvod u računarstvo*) course at the **Faculty of Electronic Engineering, University of Niš**. Each solution comes with the task text, an explanation of the approach and, where applicable, a script or simulation.
+This repository contains **solutions to the lab exercises** for the **Introduction to Computing** (*Uvod u računarstvo*) course at the **Faculty of Electronic Engineering, University of Niš**. The solutions come with an explanation of the approach and, where applicable, a script, a simulation, or an assembly program with step-by-step screenshots.
 
 > **Goal:** to serve as a learning and checking reference, not as ready-made code to copy.
 
@@ -118,21 +130,21 @@ This repository contains **solutions to the lab exercises** for the **Introducti
 
 | Area | Tools |
 |---|---|
-| Windows OS and administration | CMD, PowerShell |
-| Batch scripting | `.bat` / `.cmd` |
+| Windows OS and the command line | CMD |
+| Batch scripting | `.bat` |
 | Logic gates and digital logic | Logisim |
-| Assembly simulation | Assembly simulator |
-| Computer networks | Packet Tracer / command-line tools |
-| Web basics | HTML |
+| Processor simulation and assembly basics | SimpSim (Simple Simulator) |
 
-## Lab overview
+> New topics are added as new labs come in.
+
+## 🗂️ Lab overview
 
 | Lab | Topic | Status |
 |---|---|---|
-| [LAB-01](LAB-01-Windows_Operating_System) | Windows Operating System | ✅ Published |
-| LAB-02 | _coming soon_ | ⏳ In progress |
-| LAB-03 | _coming soon_ | ⏳ In progress |
-| ... | ... | ... |
+| [LAB-01](LAB-01-Windows_Operating_System) | Windows operating system and batch scripts | ✅ Published |
+| [LAB-02](LAB-02-LogiSim_basics) | Logisim basics | ✅ Published |
+| [LAB-03](LAB-03%20-%20Processor%20Work%20Simulator%20SimpSim%20and%20the%20Basics%20of%20Assembly) | SimpSim simulator and assembly basics | ✅ Published |
+| LAB-04 | _coming soon_ | ⏳ |
 
 > The table is updated as labs are added.
 
@@ -140,13 +152,18 @@ This repository contains **solutions to the lab exercises** for the **Introducti
 
 ```text
 Uvod_U_Racunarstvo_Computing_LAB/
-├── assets/                       # README images and animations
 ├── .github/                      # Issue and pull request templates
 ├── _TEMPLATE_LAB/                # Template for a new lab
+├── assets/                       # README images and animations
 ├── LAB-01-Windows_Operating_System/
-│   ├── README.md                 # Task text + explanation
-│   └── resenje/                  # Scripts, projects, images
-├── CONTRIBUTING.md
+│   ├── zadaci-tasks/             # Batch solutions (task_1.bat … task_15.bat)
+│   └── zadaci-sa-objasnjenjem/   # Selected tasks with explanations
+├── LAB-02-LogiSim_basics/
+│   ├── task-01/ … task-15/       # Logisim circuits (.circ) + documentation
+│   └── NAPOMENA-OBAVEZNO-PROCITATI.md
+├── LAB-03 - Processor Work Simulator SimpSim and the Basics of Assembly/
+│   ├── task-01/ … task-15/       # program.asm + objasnjenje.md + screenshots
+│   └── *.md                      # Intro to SimpSim and assembly language
 ├── LICENSE
 └── README.md
 ```
@@ -160,8 +177,14 @@ git clone https://github.com/MIhajloS07/Uvod_U_Racunarstvo_Computing_LAB.git
 :: 2. Enter the lab you want
 cd Uvod_U_Racunarstvo_Computing_LAB\LAB-01-Windows_Operating_System
 
-:: 3. Open the file in the specified software according to the lab exercise and test it on your computer
+:: 3. Open the file in the software for that lab and test it on your computer
 ```
+
+| Lab | How to open |
+|---|---|
+| LAB-01 | Run the `.bat` file from CMD |
+| LAB-02 | Open the `.circ` file in Logisim |
+| LAB-03 | Open `program.asm` in SimpSim, then assemble and run it |
 
 ⚠️ **Read the script before running it.** Batch scripts can create, move and delete files, so try them in a test folder first.
 
@@ -174,7 +197,7 @@ Contributions are welcome. Anyone who wants to help can:
 - 💡 **suggest a better or shorter solution**,
 - 🌍 **improve translations** or add comments.
 
-for details. In short:
+In short:
 
 1. **Fork** the repository.
 2. Create a branch: `git checkout -b fix/lab01-task2`
