@@ -45,7 +45,7 @@ Ovaj repozitorijum sadrži **rešenja laboratorijskih vežbi** iz predmeta **Uvo
 | [LAB-01](LAB-01-Windows_Operating_System) | Windows operativni sistem i batch skripte | 🟢 Objavljeno |
 | [LAB-02](LAB-02-LogiSim_basics) | Logisim osnove | 🟢 Objavljeno |
 | [LAB-03](LAB-03%20-%20Processor%20Work%20Simulator%20SimpSim%20and%20the%20Basics%20of%20Assembly) | SimpSim simulator i osnove asemblera | 🟢 Objavljeno |
-| [LAB-04](LAB-04-%20Synthesis%20of%20switching%20networks%20using%20Logisim%20software%20-%20advanced)| 🟢 Objavljeno |
+| [LAB-04](LAB-04-%20Synthesis%20of%20switching%20networks%20using%20Logisim%20software%20-%20advanced) | Logisim naprednije | 🟢 Objavljeno |
 
 > Tabela se dopunjuje kako se vežbe dodaju.
 
@@ -144,7 +144,7 @@ This repository contains **solutions to the lab exercises** for the **Introducti
 | [LAB-01](LAB-01-Windows_Operating_System) | Windows operating system and batch scripts | ✅ Published |
 | [LAB-02](LAB-02-LogiSim_basics) | Logisim basics | ✅ Published |
 | [LAB-03](LAB-03%20-%20Processor%20Work%20Simulator%20SimpSim%20and%20the%20Basics%20of%20Assembly) | SimpSim simulator and assembly basics | ✅ Published |
-| [LAB-04](LAB-04-%Synthesis%of%switching%networks%using%Logisim%software%-%advanced) | Logisim advanced | ✅ Published |
+| [LAB-04](LAB-04-%20Synthesis%20of%20switching%20networks%20using%20Logisim%20software%20-%20advanced) | Logisim advanced | ✅ Published |
 
 > The table is updated as labs are added.
 
