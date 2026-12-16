@@ -146,6 +146,7 @@ This repository contains **solutions to the lab exercises** for the **Introducti
 | [LAB-02](LAB-02-LogiSim_basics) | Logisim basics | ✅ Published |
 | [LAB-03](LAB-03%20-%20Processor%20Work%20Simulator%20SimpSim%20and%20the%20Basics%20of%20Assembly) | SimpSim simulator and assembly basics | ✅ Published |
 | [LAB-04](LAB-04-%20Synthesis%20of%20switching%20networks%20using%20Logisim%20software%20-%20advanced) | Logisim advanced | ✅ Published |
+| LAB-05 | Computer networks and internet | working on it... |
 
 > The table is updated as labs are added.
 
