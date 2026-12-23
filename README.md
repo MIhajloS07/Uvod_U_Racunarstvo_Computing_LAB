@@ -46,7 +46,7 @@ Ovaj repozitorijum sadrži **rešenja laboratorijskih vežbi** iz predmeta **Uvo
 | [LAB-02](LAB-02-LogiSim_basics) | Logisim osnove | 🟢 Objavljeno |
 | [LAB-03](LAB-03%20-%20Processor%20Work%20Simulator%20SimpSim%20and%20the%20Basics%20of%20Assembly) | SimpSim simulator i osnove asemblera | 🟢 Objavljeno |
 | [LAB-04](LAB-04-%20Synthesis%20of%20switching%20networks%20using%20Logisim%20software%20-%20advanced) | Logisim naprednije | 🟢 Objavljeno |
-| [LAB-05](https://github.com/MIhajloS07/Uvod_U_Racunarstvo_Computing_LAB/tree/main) | Racunarske mreze i internet | 🟢 Objavljeno |
+| [LAB-05]([https://github.com/MIhajloS07/Uvod_U_Racunarstvo_Computing_LAB/tree/main](https://github.com/MIhajloS07/Uvod_U_Racunarstvo_Computing_LAB/tree/main/LAB-05%20-%20Computer%20Networks%20and%20Web)) | Racunarske mreze i internet | 🟢 Objavljeno |
 
 > Tabela se dopunjuje kako se vežbe dodaju.
 
