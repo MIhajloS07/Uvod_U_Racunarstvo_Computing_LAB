@@ -5,70 +5,74 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Biography | Mihajlo Stoiljković</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Overpass+Mono:wght@400;600&display=swap">
     <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
     <header>
         <nav>
-            <a class="logo" href="index.html">MIHAJLO<span>.</span></a>
+            <a class="logo" href="index.html">MS<span>.</span></a>
             <ul>
                 <li><a href="index.html">Home</a></li>
-                <li><a href="biografija.html" class="aktivan">Biography</a></li>
-                <li><a href="hobiji.html">Hobbies</a></li>
-                <li><a href="index.html#sertifikati">Certificates</a></li>
+                <li><a href="bio.html" class="aktivan">Biography</a></li>
+                <li><a href="hobbies.html">Hobbies</a></li>
+                <li><a href="index.html#certs">Certificates</a></li>
                 <li><a href="index.html#skills">Tech stack</a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
-        <div class="section-head">
-            <h2>Biography</h2>
-            <span class="section-meta">Origin · Education · Focus</span>
+    <section class="bio-banner">
+        <div>
+            <h1>Biography</h1>
+            <p>From breaking my family computer to building software and embedded systems.</p>
         </div>
+    </section>
 
-        <div class="bio-layout">
-            <article class="bio-story">
-                <p>
-                    I have been drawn to computers for as long as I can remember. Around the age of three or four, I
-                    launched my first <em>GTA</em> game, and from there spending time in front of a machine turned from
-                    curiosity into a habit.
-                </p>
-                <p>
-                    Naturally, that curiosity came with collateral damage. I started breaking things—sometimes fixing a
-                    glitch only to break something else in the process—and became obsessed with diagnosing faults as
-                    fast as possible so nobody would notice I had touched the system. That early trial-and-error loop
-                    taught me how software and hardware actually behave under pressure.
-                </p>
-                <p>
-                    That background led me to <strong>Technical School "Rade Metalac" in Leskovac</strong>, where I
-                    studied as an Electrical Engineering Technician for Computers. In my third and fourth years, I moved
-                    beyond classroom exercises into larger projects, studied extra material on my own, and built a clear
-                    picture of the kind of engineer I wanted to become.
-                </p>
-                <p>
-                    Today, I am continuing my education at the <strong>Faculty of Electronic Engineering, University of
-                        Niš</strong> (Electrical Engineering and Computer Science), combining academic fundamentals with
-                    hands-on work while looking for internship and junior opportunities in backend, embedded, and
-                    software engineering.
-                </p>
-            </article>
-            <aside class="bio-logos" aria-label="Institution logos">
-                <div class="bio-logo-item">
-                    <img src="./assets/img/logo.png" alt="Faculty of Electronic Engineering, University of Niš">
-                </div>
-                <div class="bio-logo-item">
-                    <img src="./assets/img/logotsrm.png" alt="Technical School Rade Metalac, Leskovac">
-                </div>
-            </aside>
-        </div>
+    <div class="bio-body">
+        <main>
+            <div class="bio-cards">
+                <article>
+                    <h2>Where it started</h2>
+                    <p>I have been drawn to computers for as long as I can remember. Around the age of three or four I
+                        launched my first <em>GTA</em> game, and curiosity soon turned into a habit. I broke things,
+                        fixed
+                        them, sometimes broke something else, and learned to find faults fast so nobody would notice.
+                    </p>
+                </article>
+                <article>
+                    <h2>Education</h2>
+                    <p>At <strong>Technical School "Rade Metalac" in Leskovac</strong> I studied as an Electrical
+                        Engineering Technician for Computers, and started working on larger projects on my own. Today I
+                        study at the <strong>Faculty of Electronic Engineering, University of Niš</strong>.</p>
+                </article>
+                <article>
+                    <h2>Hackathons and competitions</h2>
+                    <p>I have also taken part in hackathons and competitions, where I learned to work in a team, think
+                        under pressure and turn an idea into a working solution in limited time.</p>
+                </article>
+                <article>
+                    <h2>What's next</h2>
+                    <p>I'm interested in backend, embedded and software engineering, and more recently in cybersecurity.
+                        I'm looking for an internship or junior role where I can learn and grow.</p>
+                </article>
+            </div>
 
-        <div class="hobby-nav-back">
-            <a class="dugme" href="index.html">← Back to Home</a>
-            <a class="dugme prazno" href="hobiji.html">Hobbies →</a>
-        </div>
-    </main>
+            <div class="bio-schools">
+                <img src="assets/img/logo.png" alt="Faculty of Electronic Engineering, University of Niš">
+                <img src="assets/img/logotsrm.png" alt="Technical School Rade Metalac, Leskovac">
+            </div>
+
+            <div class="hobby-nav-back">
+                <a class="dugme" href="index.html">← Back to Home</a>
+                <a class="dugme prazno" href="hobiji.html">Hobbies →</a>
+            </div>
+        </main>
+    </div>
 
     <footer>
         Mihajlo Stoiljković ·

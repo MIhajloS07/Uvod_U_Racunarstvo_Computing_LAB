@@ -537,6 +537,11 @@ nav ul a.aktivan {
     margin: 0 auto;
 }
 
+.footer-link {
+    color: var(--akcenat);
+    text-decoration: none;
+}
+
 footer {
     border-top: 1px solid var(--linija);
     text-align: center;
@@ -701,36 +706,6 @@ footer {
     gap: 10px;
 }
 
-/* Biography page */
-.bio-layout {
-    display: grid;
-    grid-template-columns: 1.45fr 1fr;
-    gap: 28px;
-    align-items: center;
-}
-
-.bio-logos {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 28px;
-    width: 100%;
-}
-
-.bio-logo-item {
-    width: min(240px, 100%);
-    display: flex;
-    justify-content: center;
-}
-
-.bio-logo-item img {
-    width: 100%;
-    height: auto;
-    object-fit: contain;
-    border-radius: 15px;
-}
-
 .contact {
     margin-top: 64px;
     padding: 56px max(20px, calc((100% - 1100px) / 2 + 20px));
@@ -802,6 +777,169 @@ footer {
     font-weight: 700;
 }
 
+/* Biography page */
+.bio-banner {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    min-height: 420px;
+    display: flex;
+    align-items: center;
+}
+
+.bio-banner::before {
+    content: "";
+    position: absolute;
+    inset: -20px;
+    background: url("../assets/img/banner.gif") center / cover;
+    filter: blur(3px) saturate(0.6);
+    z-index: -2;
+}
+
+.bio-banner::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, rgba(14, 16, 22, 0.95), rgba(14, 16, 22, 0.6));
+    z-index: -1;
+}
+
+.bio-banner>div {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.bio-banner p {
+    max-width: 520px;
+    font-size: 1.2rem;
+    color: var(--sivo);
+}
+
+.bio-body {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding-bottom: 56px;
+}
+
+.bio-body::before {
+    content: "";
+    position: absolute;
+    inset: -20px;
+    background: url("../assets/img/code.jpg") center top / 1200px;
+    filter: blur(4px);
+    opacity: 0.18;
+    z-index: -1;
+}
+
+.bio-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.bio-cards article {
+    padding: 28px;
+    background: rgba(23, 26, 35, 0.88);
+    border: 1px solid var(--linija);
+    border-radius: 10px;
+}
+
+.bio-cards h2 {
+    margin-bottom: 14px;
+}
+
+.bio-cards p {
+    color: var(--sivo);
+}
+
+.bio-schools {
+    margin-top: 40px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    animation: anim 1.4s ease-in-out infinite;
+    transform-origin: center;
+}
+
+.hobi {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    margin-bottom: 32px;
+    background: var(--kartica);
+    border: 1px solid var(--linija);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.hobi img {
+    width: 100%;
+    height: 100%;
+    min-height: 320px;
+    object-fit: cover;
+}
+
+.hobi>div {
+    padding: 32px;
+}
+
+.hobi:nth-of-type(even) img {
+    order: 2;
+}
+
+.hobi h3 {
+    font-size: 1.6rem;
+    margin-bottom: 12px;
+}
+
+.hobi p {
+    color: var(--sivo);
+    margin-bottom: 20px;
+}
+
+@media (max-width: 700px) {
+    .hobi {
+        grid-template-columns: 1fr;
+    }
+
+    .hobi img {
+        min-height: 220px;
+        height: 220px;
+    }
+
+    .hobi:nth-of-type(even) img {
+        order: 0;
+    }
+}
+
+@keyframes anim {
+
+    0%,
+    28%,
+    70%,
+    100% {
+        transform: scale(1);
+    }
+
+    14% {
+        transform: scale(1.15);
+    }
+
+    42% {
+        transform: scale(1.15);
+    }
+}
+
+@media (max-width: 700px) {
+    .bio-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
 /* Mobile */
 @media (max-width: 800px) {
     .projekat {
@@ -827,18 +965,15 @@ footer {
         gap: 4px 18px;
     }
 
-    .bio-layout {
+    .bio-banner {
+        min-height: 300px;
+    }
+
+    .bio-cards {
         grid-template-columns: 1fr;
-        align-items: start;
     }
 
-    .bio-logos {
-        flex-direction: row;
-        flex-wrap: wrap;
-        gap: 20px;
-    }
-
-    .bio-logo-item {
-        width: min(170px, 45%);
+    .projekat {
+        flex-basis: 100%;
     }
 }
