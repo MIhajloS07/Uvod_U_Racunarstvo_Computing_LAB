@@ -34,57 +34,6 @@ body {
     overflow-x: clip;
 }
 
-#certs {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
-    gap: 16px;
-}
-
-.cert {
-    padding: 12px;
-    background: var(--kartica);
-    border: 1px solid var(--linija);
-    border-radius: 10px;
-    color: var(--tekst);
-    text-decoration: none;
-    transition: border-color 0.2s ease;
-}
-
-.cert:hover {
-    border-color: #8b5a4e;
-}
-
-.cert img {
-    width: 100%;
-    height: 170px;
-    object-fit: contain;
-    padding: 10px;
-    margin-bottom: 12px;
-    background: var(--pozadina);
-    border-radius: 6px;
-}
-
-.cert h3 {
-    font-size: 0.98rem;
-    line-height: 1.35;
-}
-
-.cert p {
-    color: var(--sivo);
-    font-size: 0.85rem;
-}
-
-.more .certs {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-}
-
-.more .cert {
-    width: 260px;
-    max-width: 100%;
-}
-
 a {
     color: var(--akcenat);
 }
@@ -142,11 +91,11 @@ nav {
 }
 
 .logo {
+    text-transform: uppercase;
     font-weight: 800;
     font-size: 1.5rem;
     color: var(--tekst);
     text-decoration: none;
-    text-transform: uppercase;
 }
 
 .logo span {
@@ -276,16 +225,6 @@ nav ul a.aktivan {
     outline-offset: 3px;
 }
 
-.buttonTouch {
-    background: var(--akcenat);
-    color: #fff;
-    padding: 12px 26px;
-    border: 1px solid transparent;
-    border-radius: 4px;
-    font-weight: 700;
-    transition: background-color 0.2s, border-color 0.2s, transform 0.2s, box-shadow 0.2s;
-}
-
 /* Tech stack */
 #skills {
     display: flex;
@@ -412,7 +351,7 @@ nav ul a.aktivan {
     background: var(--akcenat);
 }
 
-/* Certificates */
+/* Certificates and awards */
 .certs-section,
 .awards-section {
     padding: 64px 0 24px;
@@ -421,32 +360,72 @@ nav ul a.aktivan {
     scroll-margin-top: 24px;
 }
 
-.mreza {
+.certs {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
-    gap: 20px;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 16px;
 }
 
-.kartica {
+.cert {
+    padding: 12px;
     background: var(--kartica);
     border: 1px solid var(--linija);
     border-radius: 10px;
-    padding: 22px;
+    color: var(--tekst);
+    text-decoration: none;
+    transition: border-color 0.2s;
 }
 
-.kartica h3 {
-    margin-bottom: 8px;
+.cert:hover {
+    border-color: var(--hover);
 }
 
-.kartica p {
-    color: var(--sivo);
-    margin-bottom: 10px;
-}
-
-.sertifikati img {
-    height: 240px;
+.cert img {
     width: 100%;
+    height: 170px;
     object-fit: contain;
+    padding: 10px;
+    margin-bottom: 12px;
+    background: var(--pozadina);
+    border-radius: 6px;
+}
+
+.cert h3 {
+    font-size: 0.98rem;
+    line-height: 1.35;
+}
+
+.cert p {
+    color: var(--sivo);
+    font-size: 0.85rem;
+}
+
+.more {
+    margin-top: 16px;
+}
+
+.more summary {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: fit-content;
+    margin: 20px auto;
+    padding: 8px 22px;
+    border: 1px solid var(--linija);
+    border-radius: 4px;
+    cursor: pointer;
+    list-style: none;
+}
+
+.more .certs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.more .cert {
+    width: 260px;
+    max-width: 100%;
 }
 
 /* Competitions and awards */
@@ -530,7 +509,7 @@ nav ul a.aktivan {
 /* Footer */
 .footer-p {
     text-align: center;
-    padding: 36px 20px 0;
+    padding: 64px 20px;
 }
 
 .footer-p img {
@@ -538,11 +517,11 @@ nav ul a.aktivan {
 }
 
 .footer-link {
-    color: var(--akcenat);
     text-decoration: none;
 }
 
 footer {
+    margin-top: 48px;
     border-top: 1px solid var(--linija);
     text-align: center;
     padding: 24px;
@@ -638,82 +617,10 @@ footer {
     top: -44px;
 }
 
-/* Hobbies page */
-.hobbies-intro {
-    color: var(--sivo);
-    max-width: 65ch;
-    margin-bottom: 32px;
-    font-size: 1.02rem;
-}
-
-.hobbies-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 20px;
-}
-
-.hobby-card {
-    background: var(--kartica);
-    border: 1px solid var(--linija);
-    border-radius: 8px;
-    padding: 24px;
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    transition: border-color 0.2s;
-}
-
-.hobby-card:hover {
-    border-color: var(--hover);
-}
-
-.hobby-tag {
-    font: 0.78rem var(--mono);
-    color: var(--plava);
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-}
-
-.hobby-card h3 {
-    font-size: 1.35rem;
-}
-
-.hobby-card p {
-    color: var(--sivo);
-    font-size: 0.96rem;
-}
-
-.hobby-details {
-    list-style: none;
-    padding-top: 12px;
-    margin-top: auto;
-    border-top: 1px solid var(--linija);
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-    font-size: 0.9rem;
-    color: var(--sivo);
-}
-
-.hobby-details strong {
-    color: var(--tekst);
-}
-
-.hobby-nav-back {
-    margin-top: 36px;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-}
-
+/* Contact */
 .contact {
-    margin-top: 64px;
     padding: 56px max(20px, calc((100% - 1100px) / 2 + 20px));
     background: var(--kartica);
-}
-
-.contact h2 {
-    display: block;
 }
 
 .contact p {
@@ -727,7 +634,6 @@ footer {
     gap: 8px;
     max-width: 600px;
     margin: 0 auto;
-    text-align: left;
 }
 
 .contact input,
@@ -744,7 +650,7 @@ footer {
 
 .contact input:focus,
 .contact textarea:focus {
-    outline: 2px solid #93c5fd;
+    outline: 2px solid var(--plava);
     outline-offset: 1px;
 }
 
@@ -760,21 +666,8 @@ footer {
     font-weight: 700;
 }
 
-.contact input:focus,
-.contact textarea:focus {
-    outline: 2px solid #93c5fd;
-    outline-offset: 1px;
-}
-
-.contact textarea {
-    resize: vertical;
-}
-
-.contact button {
-    justify-self: start;
-    cursor: pointer;
-    font: inherit;
-    font-weight: 700;
+.contact+footer {
+    margin-top: 0;
 }
 
 /* Biography page */
@@ -856,13 +749,40 @@ footer {
 }
 
 .bio-schools {
-    margin-top: 40px;
-    align-items: center;
     display: flex;
     justify-content: center;
+    align-items: center;
     gap: 20px;
+    margin-top: 40px;
     animation: anim 1.4s ease-in-out infinite;
-    transform-origin: center;
+}
+
+.bio-schools img {
+    width: 160px;
+    object-fit: contain;
+    border-radius: 15px;
+}
+
+@keyframes anim {
+
+    0%,
+    28%,
+    70%,
+    100% {
+        transform: scale(1);
+    }
+
+    14%,
+    42% {
+        transform: scale(1.15);
+    }
+}
+
+/* Hobbies page */
+.hobbies-intro {
+    color: var(--sivo);
+    max-width: 65ch;
+    margin-bottom: 32px;
 }
 
 .hobi {
@@ -901,43 +821,27 @@ footer {
     margin-bottom: 20px;
 }
 
-@media (max-width: 700px) {
-    .hobi {
-        grid-template-columns: 1fr;
-    }
-
-    .hobi img {
-        min-height: 220px;
-        height: 220px;
-    }
-
-    .hobi:nth-of-type(even) img {
-        order: 0;
-    }
+.hobby-details {
+    list-style: none;
+    padding-top: 12px;
+    border-top: 1px solid var(--linija);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 0.9rem;
+    color: var(--sivo);
 }
 
-@keyframes anim {
-
-    0%,
-    28%,
-    70%,
-    100% {
-        transform: scale(1);
-    }
-
-    14% {
-        transform: scale(1.15);
-    }
-
-    42% {
-        transform: scale(1.15);
-    }
+.hobby-details strong {
+    color: var(--tekst);
 }
 
-@media (max-width: 700px) {
-    .bio-cards {
-        grid-template-columns: 1fr;
-    }
+.hobby-nav-back {
+    margin-top: 36px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
 }
 
 /* Mobile */
@@ -969,11 +873,23 @@ footer {
         min-height: 300px;
     }
 
-    .bio-cards {
+    .bio-cards,
+    .hobi {
         grid-template-columns: 1fr;
     }
 
-    .projekat {
-        flex-basis: 100%;
+    .hobi img {
+        min-height: 220px;
+        height: 220px;
+    }
+
+    .hobi:nth-of-type(even) img {
+        order: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .bio-schools {
+        animation: none;
     }
 }
