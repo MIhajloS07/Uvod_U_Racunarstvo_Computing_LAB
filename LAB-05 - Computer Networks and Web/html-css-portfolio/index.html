@@ -24,7 +24,7 @@
 
     <section class="hero">
         <div>
-            <h1>Mihajlo<br>Stoiljković</h1>
+            <h1 aria-label="Mihajlo Stoiljković"><span id="ime"></span></h1>
             <em>software &amp; embedded engineering</em>
             <p>Student at Faculty of Electronic Engineering, University of Niš — <b>Electrical Engineering and Computer
                     Science</b></p>
@@ -70,29 +70,68 @@
                 </li>
             </ul>
             <br>
-            <div class="hero-cta-row">
-                <div class="hero-actions">
-                    <a class="dugme" href="hobiji.html">Hobbies</a>
-                    <a class="dugme prazno" href="biografija.html">Biography</a>
-                </div>
-
-            </div>
         </div>
     </section>
 
-    <main>
-        <div id="skills">
-            <img src="https://skillicons.dev/icons?i=cs,cpp,c,java,python,js,html,css,dotnet,qt,flask,nodejs&theme=dark"
-                alt="Languages and frameworks" />
-            <img src="https://skillicons.dev/icons?i=mysql,sqlite,redis,docker,postman,arduino,raspberrypi,git,github,npm,vscode,visualstudio,linux,windows,figma&theme=dark"
-                alt="Data and tools" />
+    <div class="section-bio">
+        <div class="section-head">
+            <h2>Short Bio</h2>
+            <p class="section-meta">A brief overview of my background, education, and experience.</p>
         </div>
+        <p class="biography-p">
+            Hi, I'm Mihajlo, an Electrical Engineering and Computer Science student at the Faculty of Electronic
+            Engineering, University of Niš. I work where software meets hardware, and I enjoy backend development,
+            embedded systems and building things that solve real problems.
+        </p>
+        <p class="biography-p">
+            Recently I've also become interested in cybersecurity. I'm curious about how systems can be attacked and
+            how to protect them, and I want to bring that mindset into the software and devices I build.
+        </p>
+        <p class="biography-p">
+            I care about code that is clean, tested and easy to run. I'm looking for an internship or junior role
+            where I can learn from experienced engineers, ship real features and grow as a software and embedded
+            engineer.
+        </p>
+        <div class="hero-cta-row">
+            <div class="hero-actions">
+                <a class="dugme" href="hobiji.html">Hobbies</a>
+                <a class="dugme prazno" href="biografija.html">More about biography</a>
+            </div>
+        </div>
+    </div>
 
+    <main>
         <p class="intership-p">
             I'm looking for an internship or junior role where I can learn from experienced engineers, ship real
             features, and grow in backend, embedded, and software engineering.
         </p>
 
+        <div class="section-head">
+            <h2>Tech stack</h2>
+        </div>
+        <div id="skills">
+            <div class="traka">
+                <div class="red">
+                    <img src="https://skillicons.dev/icons?i=cs,cpp,c,java,python,js,html,css,dotnet,qt,flask,nodejs&theme=dark"
+                        alt="Languages and frameworks">
+                    <img src="https://skillicons.dev/icons?i=cs,cpp,c,java,python,js,html,css,dotnet,qt,flask,nodejs&theme=dark"
+                        alt="">
+                    <img src="https://skillicons.dev/icons?i=cs,cpp,c,java,python,js,html,css,dotnet,qt,flask,nodejs&theme=dark"
+                        alt="">
+                </div>
+            </div>
+            <div class="traka">
+                <div class="red obrnuto">
+                    <img src="https://skillicons.dev/icons?i=mysql,sqlite,redis,docker,postman,arduino,raspberrypi,git,github,npm,vscode,visualstudio,linux,windows,figma&theme=dark"
+                        alt="Data and tools">
+                    <img src="https://skillicons.dev/icons?i=mysql,sqlite,redis,docker,postman,arduino,raspberrypi,git,github,npm,vscode,visualstudio,linux,windows,figma&theme=dark"
+                        alt="">
+                    <img src="https://skillicons.dev/icons?i=mysql,sqlite,redis,docker,postman,arduino,raspberrypi,git,github,npm,vscode,visualstudio,linux,windows,figma&theme=dark"
+                        alt="">
+                </div>
+            </div>
+        </div>
+        <br><br>
         <div class="section-head">
             <h2>Featured projects</h2>
         </div>
@@ -268,6 +307,21 @@
         <a href="https://www.linkedin.com/in/mihajlo-stoiljkovi%C4%87-aa1560355/" target="_blank"
             rel="noopener">LinkedIn</a>
     </footer>
+
+    <!-- Include Typed.js library -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+        new Typed("#ime", {
+            strings: ["Mihajlo<br>Stoiljković"],
+            typeSpeed: 90,     // typing speed in milliseconds
+            backSpeed: 50,     // speed of backspacing in milliseconds
+            backDelay: 2000,   // delay before backspacing in milliseconds
+            startDelay: 300,
+            loop: true,
+            showCursor: true,
+            cursorChar: "|"
+        });
+    </script>
 </body>
 
 </html>

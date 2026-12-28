@@ -6,6 +6,7 @@
     --tekst: #f1ede5;
     --sivo: #a9afbe;
     --akcenat: #54322a;
+    --karticaBio: #22272c;
 }
 
 html {
@@ -25,6 +26,19 @@ body {
     color: var(--tekst);
     font-family: "Segoe UI", system-ui, sans-serif;
     line-height: 1.65;
+}
+
+/* Da bude od pocetka do kraja */
+.section-bio {
+    background: var(--kartica);
+    padding: 36px max(20px, calc((100% - 1100px) / 2 + 20px)) 40px;
+}
+
+.biography-p {
+    color: var(--sivo);
+    font-size: 1.2rem;
+    max-width: 65ch;
+    margin-bottom: 16px;
 }
 
 a {
@@ -70,6 +84,46 @@ nav ul {
     gap: 26px;
 }
 
+.traka {
+    width: 100%;
+    overflow: hidden;
+    padding: 6px 0;
+    mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent);
+}
+
+.red {
+    display: flex;
+    width: max-content;
+    animation: klizi 25s linear infinite;
+    /* manji broj = brže */
+}
+
+.red img {
+    height: 56px;
+    max-width: none;
+    padding-right: 12px;
+}
+
+.obrnuto {
+    animation-direction: reverse;
+}
+
+.traka:hover .red {
+    animation-play-state: paused;
+}
+
+@keyframes klizi {
+    to {
+        transform: translateX(-33.333%);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .red {
+        animation: none;
+    }
+}
+
 nav ul a {
     color: var(--sivo);
     text-decoration: none;
@@ -84,7 +138,7 @@ nav ul a.aktivan {
     color: var(--akcenat);
 }
 
-/* Naslovna */
+/* Hero section */
 .hero {
     min-height: min(56.25vw, 88vh);
     background:
@@ -104,6 +158,7 @@ nav ul a.aktivan {
 .hero h1 {
     font-size: clamp(2.2rem, 5vw, 4.2rem);
     line-height: 1.05;
+    min-height: 2.1em;
     text-transform: uppercase;
 }
 
@@ -241,11 +296,9 @@ nav ul a.aktivan {
     border: 1px solid var(--sivo);
 }
 
-/* Sadržaj */
 main {
     max-width: 1100px;
     margin: 0 auto;
-    padding: 50px 20px;
 }
 
 h1 {
