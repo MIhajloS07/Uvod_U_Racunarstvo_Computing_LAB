@@ -269,12 +269,6 @@ nav ul a.aktivan {
     }
 }
 
-@media (prefers-reduced-motion: reduce) {
-    .red {
-        animation: none;
-    }
-}
-
 /* Projects carousel */
 .karusel {
     width: min(1400px, 100vw);
